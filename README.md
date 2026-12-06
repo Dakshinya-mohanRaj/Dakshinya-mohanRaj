@@ -41,29 +41,30 @@
       <br /><br />
       <sub>Status: <b>Active Development</b></sub>
     </td>
-    <td width="50%" valign="top">
-      <h4>🎓 IIITApfolio</h4>
-      <p>An academic and non-academic digital portfolio system designed to showcase and track project submissions for IIIT-A students.</p>
-      <code>HTML5</code> &bull; <code>CSS3</code> &bull; <code>JavaScript</code> &bull; <code>Node.js</code> &bull; <code>MySQL</code>
-      <br /><br />
-      <a href="https://github.com/Dakshinya-mohanRaj/Dakshinya-portfolio"><b>Explore Project →</b></a>
-    </td>
+<td width="50%" valign="top">
+  <h4>🤖 DocuBot</h4>
+  <p>
+    An AI-powered document Q&A chatbot built using RAG
+    (Retrieval-Augmented Generation). Users can upload
+    documents and ask questions, summarize content, and
+    retrieve accurate, context-aware answers directly
+    from their files.
+  </p>
+  <code>Python</code> &bull; <code>FastAPI</code> &bull;
+  <code>ChromaDB</code> &bull; <code>LLM</code> &bull;
+  <code>Embeddings</code> &bull; <code>RAG</code>
+  <br /><br />
+  <a href="YOUR_DOCUBOT_GITHUB_LINK"><b>Explore Project →</b></a>
+</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>☁️ ProjectX</h4>
-      <p>A robust cloud-based file sharing web application powered by AWS S3 buckets for secure storage, retrieval, and management.</p>
-      <code>React</code> &bull; <code>AWS S3</code> &bull; <code>Express.js</code> &bull; <code>MongoDB</code>
-      <br /><br />
-      <a href="https://github.com/Dakshinya-mohanRaj/Dakshinya-portfolio"><b>Explore Project →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📈 CrypTrack</h4>
-      <p>A real-time cryptocurrency monitor offering live market tickers, data tracking, and dynamic visual indicators of digital assets.</p>
-      <code>React</code> &bull; <code>Tailwind CSS</code> &bull; <code>Express.js</code> &bull; <code>Binance API</code>
-      <br /><br />
-      <a href="https://github.com/Dakshinya-mohanRaj/Dakshinya-portfolio"><b>Explore Project →</b></a>
-    </td>
+<td width="50%" valign="top">
+  <h4>🎓 College Staff Task Portal</h4>
+  <p>A role-based college task scheduling and monitoring portal where HODs assign daily work orders to faculty and coordinators based on their responsibilities, track task progress, and monitor completion.</p>
+  <code>Next.js</code> &bull; <code>React</code> &bull; <code>TypeScript</code> &bull; <code>Prisma</code> &bull; <code>PostgreSQL</code> &bull; <code>Neon</code>
+  <br /><br />
+  <a href="YOUR_GITHUB_REPOSITORY_LINK"><b>Explore Project →</b></a>
+</td>
   </tr>
 </table>
 
